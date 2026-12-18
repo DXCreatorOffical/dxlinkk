@@ -7,12 +7,12 @@ const SITE_CONFIG = {
   profile: {
     name: "DX CREATOR",
     bio: "Content Creator • Digital Artist • Gamer",
-    avatarUrl: "assets/avatar.png",
+    avatarUrl: "https://ibb.co/Z1LfyrKq",
     footer: "© 2026 DX OFFICIAL • MADE WITH PASSION"
   },
 
   qris: {
-    imageUrl: "assets/qris.png",
+    imageUrl: "https://ibb.co/Y44bhLPV",
     merchantName: "DX OFFICIAL STORE"
   },
 
@@ -36,7 +36,7 @@ const SITE_CONFIG = {
     {
       title: "YouTube Channel",
       subtitle: "Subscribe untuk video & live stream",
-      url: "pages/not_found.html",
+      url: "not_found.html",
       type: "link",
       icon: "youtube"
     },
@@ -50,7 +50,7 @@ const SITE_CONFIG = {
     {
       title: "Telegram",
       subtitle: "Komunitas & Info Update Terbaru",
-      url: "pages/not_found.html",
+      url: "not_found.html",
       type: "link",
       icon: "telegram"
     }
@@ -59,8 +59,8 @@ const SITE_CONFIG = {
   // Ikon Media Sosial Tambahan di Bagian Bawah
   socials: [
     { name: "Instagram", url: "https://www.instagram.com/dxcreatoroffc", icon: "instagram" },
-    { name: "Discord", url: "pages/not_found.html", icon: "discord" },
-    { name: "X / Twitter", url: "pages/not_found.html", icon: "x" }
+    { name: "Discord", url: "not_found.html", icon: "discord" },
+    { name: "X / Twitter", url: "not_found.html", icon: "x" }
   ]
 };
 
