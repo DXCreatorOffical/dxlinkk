@@ -7,7 +7,7 @@ const SITE_CONFIG = {
   profile: {
     name: "DX CREATOR",
     bio: "Content Creator • Digital Artist • Gamer",
-    avatarUrl: "avtar.png",
+    avatarUrl: "avatar.png",
     footer: "© 2026 DX OFFICIAL • MADE WITH PASSION"
   },
 
