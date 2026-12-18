@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official Personal Links & Social Hub" />
+  <title>DX — Official Links</title>
+
+  <!-- Google Fonts: Space Grotesk (Display) & Plus Jakarta Sans (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Latar Belakang Galaksi & Kanvas Partikel -->
+  <div class="cosmos-bg" aria-hidden="true">
+    <div class="nebula nebula-1"></div>
+    <div class="nebula nebula-2"></div>
+    <div class="nebula nebula-3"></div>
+    <div class="grid-overlay"></div>
+    <canvas id="starfield"></canvas>
+  </div>
+
+  <!-- Kontainer Utama -->
+  <main class="wrapper">
+    <section class="glass-card" id="mainCard">
+      <!-- Aksen Garis Cahaya Atas -->
+      <div class="card-top-glow"></div>
+
+      <!-- Tombol Bagikan Profil (Pojok Kanan Atas) -->
+      <button class="share-btn" id="shareProfileBtn" title="Salin Link Profil" aria-label="Salin Link Profil">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="18" cy="5" r="3"></circle>
+          <circle cx="6" cy="12" r="3"></circle>
+          <circle cx="18" cy="19" r="3"></circle>
+          <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+          <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+        </svg>
+      </button>
+
+      <!-- Bagian Profil -->
+      <header class="profile-header">
+        <div class="avatar-ring">
+          <div class="avatar-glow"></div>
+          <img src="assets/avatar.png" alt="Foto Profil" id="profileAvatar" class="avatar-img" />
+          <span class="status-badge" title="Online / Active"></span>
+        </div>
+
+        <div class="profile-info">
+          <h1 class="profile-name">
+            <span id="profileName">DX CREATOR</span>
+            <!-- Lencana Terverifikasi -->
+            <svg class="verified-icon" viewBox="0 0 24 24" fill="none" aria-label="Verified">
+              <path d="M12 2L14.8 4.4L18.4 4.1L19.4 7.6L22.5 9.6L21.3 13L22.5 16.4L19.4 18.4L18.4 21.9L14.8 21.6L12 24L9.2 21.6L5.6 21.9L4.6 18.4L1.5 16.4L2.7 13L1.5 9.6L4.6 7.6L5.6 4.1L9.2 4.4L12 2Z" fill="url(#verifiedGrad)"/>
+              <path d="M8.5 12.5L10.8 14.8L15.8 9.5" stroke="#09090b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <defs>
+                <linearGradient id="verifiedGrad" x1="2" y1="2" x2="22" y2="24" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#c084fc"/>
+                  <stop offset="0.5" stop-color="#e2e8f0"/>
+                  <stop offset="1" stop-color="#38bdf8"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </h1>
+          <p class="profile-bio" id="profileBio">Content Creator • Digital Artist • Gamer</p>
+        </div>
+      </header>
+
+      <!-- Daftar Tombol Vertikal (Di-render otomatis oleh script.js) -->
+      <nav class="links-container" id="linksContainer" aria-label="Tautan Utama"></nav>
+
+      <!-- Ikon Media Sosial Tambahan (Mini Bar) -->
+      <div class="social-mini-bar" id="socialMiniBar"></div>
+
+      <!-- Footer -->
+      <footer class="card-footer">
+        <div class="footer-divider"></div>
+        <p id="footerText">© 2026 DX OFFICIAL • ALL RIGHTS RESERVED</p>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Modal Popup QRIS -->
+  <div class="modal-backdrop" id="qrisModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <button class="modal-close" id="closeModalBtn" aria-label="Tutup Modal">&times;</button>
+      <div class="modal-badge">DUKUNG CREATOR</div>
+      <h2 id="modalTitle">Donasi Via QRIS</h2>
+      <p class="modal-desc">Scan kode QR di bawah menggunakan GoPay, OVO, DANA, ShopeePay, atau Mobile Banking.</p>
+
+      <div class="qris-frame">
+        <div class="scanner-line"></div>
+        <img src="assets/qris.png" alt="Kode QRIS Donasi" id="qrisImage" />
+      </div>
+
+      <div class="modal-actions">
+        <a href="assets/qris.png" download="QRIS-Donasi.png" class="btn-secondary" id="downloadQrisBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          Simpan QRIS
+        </a>
+        <button type="button" class="btn-primary" id="copyMerchantBtn">Salin Nama Merchant</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span class="toast-dot"></span>
+    <span id="toastMessage">Link berhasil disalin!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
