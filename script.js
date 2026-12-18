@@ -7,12 +7,12 @@ const SITE_CONFIG = {
   profile: {
     name: "DX CREATOR",
     bio: "Content Creator • Digital Artist • Gamer",
-    avatarUrl: "https://ibb.co/Z1LfyrKq",
+    avatarUrl: "avtar.png",
     footer: "© 2026 DX OFFICIAL • MADE WITH PASSION"
   },
 
   qris: {
-    imageUrl: "https://ibb.co/Y44bhLPV",
+    imageUrl: "qris.png",
     merchantName: "DX OFFICIAL STORE"
   },
 
